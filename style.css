@@ -1,0 +1,64 @@
+body {
+    background-image: url('175.png');
+    background-size: 250px;
+}
+
+#container, 
+header, 
+#left, 
+#right, 
+main, 
+footer {
+    background-color: aliceblue;
+    border: black 2px solid;
+    padding: 10px;
+}
+
+#container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: cornflowerblue;
+    text-align: center;
+}
+
+#content {
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+main {
+    width: 100%;
+}
+
+#left {
+    width: 200px;
+    margin-right: 10px;
+}
+
+#right {
+    width: 200px;
+    margin-left: 10px;
+}
+
+@media only screen and (max-width: 800px) {
+    #content {
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+
+    #left, 
+    #right {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    main {
+        box-sizing: border-box;
+        margin: 0;
+    }
+}
