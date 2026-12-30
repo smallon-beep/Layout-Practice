@@ -1,26 +1,45 @@
-body {
-    background-image: url('175.png');
-    background-size: 250px;
+@font-face {
+    font-family: 'starborn';
+    src: url('starborn.ttf') format('truetype'),
 }
 
-#container, 
+body {
+    background-image: url('111.png');
+    background-size: 500px;
+}
+
 header, 
 #left, 
 #right, 
 main, 
 footer {
     background-color: aliceblue;
-    border: black 2px solid;
+    border: rgb(124, 73, 59) 2px solid;
+    border-radius: 5px;
     padding: 10px;
+    text-align: center;
 }
 
 #container {
+    background-color: aliceblue;
+    border: darkolivegreen 2px solid;
+    border-radius: 10px;
+    padding: 10px;
+    color: rgb(124, 73, 59);
+    
     max-width: 1000px;
     margin: 0 auto;
 }
 
 header {
-    background-color: cornflowerblue;
+    background-image: url('Ni-no-Kuni-Wrath-of-the-White-Witch-Screenshot-105.png');
+    background-position: center;
+    background-size: cover;
+    min-height: 200px;
+
+    font-family: 'starborn';
+    color: rgb(147, 68, 12);
+    size: 500px;
     text-align: center;
 }
 
@@ -34,14 +53,24 @@ main {
     width: 100%;
 }
 
-#left {
+#left,
+#right {
+    background-image: url('160.png');
+    background-size: 100px;
+    border-color:rgb(124, 73, 59);
     width: 200px;
+}
+
+#left {
     margin-right: 10px;
 }
 
 #right {
-    width: 200px;
     margin-left: 10px;
+}
+
+b {
+    color: rgb(218, 165, 32);
 }
 
 @media only screen and (max-width: 800px) {
