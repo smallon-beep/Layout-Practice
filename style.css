@@ -38,8 +38,7 @@ header {
     min-height: 200px;
 
     font-family: 'starborn';
-    color: rgb(147, 68, 12);
-    size: 500px;
+    color: #4f5151;
     text-align: center;
 }
 
@@ -69,8 +68,27 @@ main {
     margin-left: 10px;
 }
 
+#chikorita {
+    border: rgb(124, 73, 59) 2px solid;
+    border-radius: 5px;
+    padding: 10px;
+
+    background-image: url('giphy.gif');
+    background-position: center;
+    background-size: cover;
+    min-height: 100px;
+}
+
 b {
-    color: rgb(218, 165, 32);
+    color: #ecd08e;
+}
+
+a {
+    color: rgb(247, 72, 101);
+}
+
+ul {
+    list-style: url('frog16.gif');
 }
 
 @media only screen and (max-width: 800px) {
